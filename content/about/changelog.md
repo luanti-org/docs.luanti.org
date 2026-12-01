@@ -28,7 +28,7 @@ Released on 1 December 2026.
 
 ## 5.17.0 → 5.18.0
 
-**[Release](https://github.com/luanti-org/luanti/releases/tag/5.18.0)**
+**[Blog post](https://blog.luanti.org/2026/11/09/5.18.0-released/)** - **[Release](https://github.com/luanti-org/luanti/releases/tag/5.18.0)**
 
 Released on 29 October 2026.
 
@@ -96,7 +96,7 @@ Released on 29 October 2026.
 
 ## 5.16.0 → 5.17.0
 
-**[Release](https://github.com/luanti-org/luanti/releases/tag/5.17.0)**
+**[Blog post](https://blog.luanti.org/2026/08/21/5.17.0-released/)** - **[Release](https://github.com/luanti-org/luanti/releases/tag/5.17.0)**
 
 Released on 20 August 2026.
 
@@ -170,7 +170,7 @@ Released on 10 May 2026.
 
 ## 5.15.0 → 5.16.0
 
-**[Release](https://github.com/luanti-org/luanti/releases/tag/5.16.0)**
+**[Blog post](https://blog.luanti.org/2026/05/24/5.16-released/)** - **[Release](https://github.com/luanti-org/luanti/releases/tag/5.16.0)**
 
 Released on 8 May 2026.
 
