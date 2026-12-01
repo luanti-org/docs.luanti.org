@@ -78,6 +78,7 @@ NDEBUG
 netcode
 newtable
 NTFS
+OFTC
 openal
 optipng
 pastebin

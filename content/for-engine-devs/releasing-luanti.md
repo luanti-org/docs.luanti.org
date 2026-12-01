@@ -290,6 +290,8 @@ Check that the util/bump_version.sh script did the following steps:
 
 - **Arch Linux**/Manjaro: can be flagged outdated on the [package page](https://archlinux.org/packages/extra/x86_64/luanti/)
 - **Debian**/Ubuntu: has [own version tracking](https://tracker.debian.org/pkg/luanti), no need to contact
+  - In case of important security fixes, a CVE must be filed to initiate updates on `stable`!
+  - If `testing` is too outdated: submit a Wishlist bug (formal) or join `#debian-games` on OFTC (direct)
 - **Fedora** and others: should automatically show up [here](https://release-monitoring.org/project/1978/), but can be flagged manually
 - **F-Droid**: has volunteer maintainers, if nobody notices consider opening an issue [here](https://gitlab.com/fdroid/fdroiddata/-/issues)
 - **Snap**: open an issue (or contribute) [here](https://github.com/snapcrafters/minetest)
