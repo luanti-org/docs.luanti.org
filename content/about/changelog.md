@@ -18,12 +18,12 @@ Released on 1 December 2026.
 ⚠️ **This release fixes security vulnerabilities affecting the client.** ⚠️
 
 ### Client / Audiovisuals
-- Fix client hang on invalid particles, and wrong `"sheet_d2"` synchronization (_ZenonSeth_)
+- Fix client hang on invalid particles, and wrong `"sheet_2d"` synchronization (_ZenonSeth_)
 - Fix crash caused by invalid `"plantlike_rooted"` node registrations (_cs384_)
 - Android: Fix stuck progress indicator (_9LJ9_)
 
 ### Misc / Maintenance
-- Update the build system (_sfan5_)
+- Update build system dependencies to fix CVEs (_sfan5_)
 
 
 ## 5.17.0 → 5.18.0
