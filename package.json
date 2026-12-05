@@ -21,8 +21,8 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@playwright/test": "^1.65.1",
-    "cspell": "^10.5.2",
+    "@playwright/test": "^1.65.2",
+    "cspell": "^10.7.0",
     "linkinator": "^8.1.0",
     "prettier": "^3.10.1",
     "sort-package-json": "^4.1.0",
