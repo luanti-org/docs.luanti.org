@@ -24,7 +24,7 @@
     "@playwright/test": "^1.65.2",
     "cspell": "^10.7.0",
     "linkinator": "^8.1.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "sort-package-json": "^4.1.0",
     "start-server-and-test": "^3.0.13"
   },
