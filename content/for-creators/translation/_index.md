@@ -62,7 +62,8 @@ There are two types of translations that need maintenance: Client-side (using Ge
 
 #### Contributing a new translation
 
-To create a new translation, one must create a directory named after the [language code](http://www.mathguide.de/info/tools/languagecode.html), creating a copy of the `po/minetest.pot` file as `po/_LANG_/minetest.po`, and translating the original english text into your language; then `cmake` will detect it and `make` builds the language.
+To create a new translation, one must create a directory named after the two-letter [language code](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes),
+creating a copy of the `po/minetest.pot` file as `po/_LANG_/minetest.po`, and translating the original english text into your language; then `cmake` will detect it and `make` builds the language.
 
 However, it is recommended to contact a core dev to create the .po file for you language and then use [weblate](https://hosted.weblate.org/projects/minetest/minetest/) to translate.
 
