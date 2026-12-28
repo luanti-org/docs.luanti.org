@@ -69,6 +69,10 @@ However, it is recommended to contact a core dev to create the .po file for you 
 
 _Note to coredevs_: Creating a new language directly from weblate is sufficient, no need to mess with the files directly in the repository.
 
+#### Comments for translators
+
+`util/updatepo.sh` includes [`TRANSLATORS:` comments](/for-creators/translation/mods-and-games#comments-for-translators) from the C++ and Lua source code in the translation template.
+
 #### How to merge translations from Hosted Weblate
 
 Translations should be merged in bulk, and not too often, to not create too large "noise" in the commit log.
