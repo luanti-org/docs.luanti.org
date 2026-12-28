@@ -133,6 +133,17 @@ We highly recommend you use PO instead of TR, if you can.
 
 If you’re stuck with TR, the [modtools](https://github.com/luanti-org/modtools) contain a an extremely useful tool that can automatically generate and update TR files for mods.
 
+### Comments for translators
+
+Explain ambiguous texts and placeholders with a `TRANSLATORS:` comment directly above the text:
+
+```lua
+-- TRANSLATORS: @1 is a player name, @2 is the number of points.
+core.chat_send_all(S("@1 scored @2 points.", player_name, points))
+```
+
+Then run [`flint generate pot`](/for-creators/flint/generate/#translations) to create or update the POT file, including these comments. If your mod still uses TR, convert it to PO with [`flint convert`](/for-creators/flint/convert/) first.
+
 ### Online translation
 
 It is very useful for translators to be able to translate your thing in the browser.
